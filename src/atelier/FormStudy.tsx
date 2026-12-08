@@ -1,41 +1,20 @@
 import { useEffect, useRef, useState } from 'react'
 
-const studies = [
-  { id: 'seed', label: 'Seed' },
-  { id: 'gyro', label: 'Gyro' },
-  { id: 'dial', label: 'Dial' },
-  { id: 'field', label: 'Field' },
-] as const
+const studies = ['seed', 'gyro', 'dial', 'field'] as const
 
-type StudyId = (typeof studies)[number]['id']
+type StudyId = (typeof studies)[number]
 
 export function FormStudy() {
-  const [id, setId] = useState<StudyId>(
-    () => studies[Math.floor(Math.random() * studies.length)].id,
-  )
+  const [id] = useState<StudyId>(() => studies[Math.floor(Math.random() * studies.length)])
 
   return (
     <div className="at-study">
-      <p className="at-study__cap">Form study · {studies.findIndex((study) => study.id === id).toString().padStart(2, '0')}</p>
+      <p className="at-study__cap">Form study · {studies.indexOf(id).toString().padStart(2, '0')}</p>
       <div className="at-stage">
         {id === 'seed' ? <Seed /> : null}
         {id === 'gyro' ? <Gyro /> : null}
         {id === 'dial' ? <Dial /> : null}
         {id === 'field' ? <Field /> : null}
-      </div>
-      <div className="at-study__switch" role="tablist" aria-label="Form studies">
-        {studies.map((study) => (
-          <button
-            key={study.id}
-            type="button"
-            role="tab"
-            aria-selected={study.id === id}
-            className={study.id === id ? 'is-on' : undefined}
-            onClick={() => setId(study.id)}
-          >
-            {study.label}
-          </button>
-        ))}
       </div>
     </div>
   )

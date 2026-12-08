@@ -13,8 +13,8 @@ export function Close() {
       </Reveal>
       <Reveal delay={140}>
         <p className="at-close__lede">
-          If you want to talk about a system, a game, or something that does not
-          exist yet — email is best.
+          Email is the best way to reach me, about a job or anything on this
+          page.
         </p>
       </Reveal>
       <Reveal delay={180}>

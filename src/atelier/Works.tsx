@@ -2,19 +2,6 @@ import { Reveal } from '../components/Reveal'
 import { works } from '../data/work'
 import { Specimen } from './Specimen'
 
-const thoughts: Record<string, string> = {
-  fantasy:
-    'A private analyst for the league. Scrape ESPN league data, consolidate ranks from different sources, then Gemini for waiver and trade recs.',
-  // birdseye:
-  //   'A feeder camera and species IDs that stay local. A Bird Buddy for your own hardware, still taking shape.',
-  beers:
-    'The group chat keeps the tally. Pace, rankings, and the long count toward one million beers.',
-  citysnipe:
-    'A pin drops on a globe. You name the nearest city. Compete against your friends in daily challenges across three different difficulties.',
-  buzzbowl:
-    'Host on a TV, buzz from phones. Live Socket.io rooms — a party game that has to feel instant.',
-}
-
 export function Works() {
   return (
     <section className="at-works" id="work">
@@ -24,7 +11,7 @@ export function Works() {
         </Reveal>
         <Reveal delay={70}>
           <h2 className="at-display">
-            Four objects from the <em>studio table</em>.
+            Four things I built <em>outside work</em>.
           </h2>
         </Reveal>
       </div>
@@ -66,7 +53,7 @@ export function Works() {
               </div>
             </Reveal>
             <Reveal delay={110}>
-              <p className="at-piece__lede">{thoughts[work.id] ?? work.lede}</p>
+              <p className="at-piece__lede">{work.lede}</p>
             </Reveal>
             <Reveal delay={160}>
               <ul className="at-facts">

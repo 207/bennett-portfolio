@@ -605,25 +605,6 @@ html.atelier.fine .at-cursor {
   transform: translate(calc((var(--mx) - 0.5) * 7.5rem), calc((var(--my) - 0.5) * 6rem));
 }
 
-.at-study__switch {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.5rem;
-  margin-top: 0.55rem;
-}
-
-.at-study__switch button {
-  font-family: var(--at-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--at-muted);
-}
-
-.at-study__switch button.is-on {
-  color: var(--at-terra);
-}
-
 /* Mind */
 .at-mind {
   padding: clamp(5.5rem, 14vh, 9.5rem) var(--at-pad) clamp(3rem, 8vh, 5rem);
@@ -876,6 +857,7 @@ a.at-shot:focus-visible {
   object-position: center top;
 }
 
+.at-piece--quotidian .at-shot img,
 .at-piece--citysnipe .at-shot img,
 .at-piece--buzzbowl .at-shot img {
   object-position: center;

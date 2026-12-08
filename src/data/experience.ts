@@ -13,10 +13,10 @@ export const roles: Role[] = [
     when: 'Jul 2023 — now',
     where: 'McLean, VA',
     points: [
-      'Apigee gateway: mainframe monolith → AWS microservices. $2M+ annual savings.',
-      'Spring Boot virtualization on Kubernetes. Test data: hours → minutes. 90% automation, a quarter early.',
-      'Shared GraphQL/Kafka Java library. App onboarding: 2 weeks → 3 days.',
-      'REST → WebSockets + WebFlux. 300k+ events/hour.',
+      'Apigee gateway for moving a mainframe monolith to AWS microservices. $2M+ in annual savings.',
+      'Spring Boot virtualization on Kubernetes. Cut test data time from hours to minutes and reached 90% automation a quarter early.',
+      'Shared GraphQL/Kafka Java library that cut app onboarding from 2 weeks to 3 days.',
+      'Moved from REST to WebSockets and WebFlux, handling 300k+ events an hour.',
     ],
   },
   {

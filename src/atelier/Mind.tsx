@@ -30,8 +30,9 @@ export function Mind() {
         </Reveal>
         <Reveal delay={140}>
           <p className="at-mind__copy">
-            Spring, Kafka, GraphQL, Kubernetes, AWS. Penn State CS. After hours I
-            ship games and tools — objects meant to be opened, used, and played.
+            At work I build backend systems with Spring, Kafka and GraphQL on
+            Kubernetes and AWS. Outside work I make games and small apps, and you
+            can try most of them below.
           </p>
         </Reveal>
       </div>

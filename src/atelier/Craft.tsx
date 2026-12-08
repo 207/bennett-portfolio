@@ -9,7 +9,7 @@ export function Craft() {
       </Reveal>
       <Reveal delay={70}>
         <h2 className="at-display">
-          The work that holds <em>under load</em>.
+          Where I've <em>worked</em>.
         </h2>
       </Reveal>
 

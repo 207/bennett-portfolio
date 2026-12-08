@@ -29,8 +29,6 @@ export function Specimen({ work }: { work: Work }) {
   }
 
   switch (work.id) {
-    case 'fantasy':
-      return <FantasyPlate />
     case 'beers':
       return <BeersPlate />
     case 'citysnipe':
@@ -40,29 +38,6 @@ export function Specimen({ work }: { work: Work }) {
     default:
       return null
   }
-}
-
-function FantasyPlate() {
-  const rows = [
-    { n: '01', name: 'Fused rank', w: '88%' },
-    { n: '02', name: 'Waiver rec', w: '72%' },
-    { n: '03', name: 'Trade note', w: '61%' },
-    { n: '04', name: 'League pulse', w: '44%' },
-  ]
-  return (
-    <div className="at-plate at-plate--ochre" aria-hidden="true">
-      <p className="at-plate__cap">Intel sheet</p>
-      <ol className="at-ranks">
-        {rows.map((row) => (
-          <li key={row.n}>
-            <span>{row.n}</span>
-            <b>{row.name}</b>
-            <i style={{ width: row.w }} />
-          </li>
-        ))}
-      </ol>
-    </div>
-  )
 }
 
 function BeersPlate() {

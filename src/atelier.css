@@ -675,7 +675,7 @@ html.atelier.fine .at-cursor {
 
 .at-index a {
   display: grid;
-  grid-template-columns: 3.2rem 1.3fr 1fr auto;
+  grid-template-columns: 3.2rem 1.3fr 1fr 8rem;
   gap: 1rem;
   align-items: baseline;
   padding: 1.15rem 0.15rem;
@@ -698,6 +698,10 @@ html.atelier.fine .at-cursor {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--at-muted);
+}
+
+.at-index b {
+  justify-self: end;
 }
 
 .at-index strong {
